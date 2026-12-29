@@ -112,7 +112,7 @@ export const getFilePath = (filePath: string, replacer: PathReplacer[]) => {
     });
     return final;
 
-old rewirte path */
+old rewrite path */
 }
 
 export const mapVeracodeSeverityToCVSS = (severity: number): string => {
