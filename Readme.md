@@ -41,8 +41,8 @@ To configure this action, edit the settings in the provided /workflows/main.yml 
 - ### `finding-rule-level`
   **WARNING  
   The 'finding-rule-level' input is deprecated and will be removed in a future release.  
-  It will be overwritten witten with 4:3:0  
-  This setting is not needed anymore as GitHub as introduced granular control over the severity of findings  
+  It will be overwritten with 4:3:0  
+  This setting is not needed anymore as GitHub has introduced granular control over the severity of findings  
   Please find more informarion here: https://github.blog/changelog/2021-07-19-codeql-code-scanning-new-severity-levels-for-security-alerts/#about-security-severity-levels**  
     
   **Optional** The conversion rule from Veracode finding levels to Github levels.
@@ -148,7 +148,7 @@ To configure this action, edit the settings in the provided /workflows/main.yml 
         with:
           results-json: /tmp/policy_flaws.json
           output-results-sarif: veracode-results.sarif
-          scan-tpye: policy
+          scan-type: policy
           source-base-path-1: "^com/veracode:src/main/java/com/veracode"
           source-base-path-2: "^WEB-INF:src/main/webapp/WEB-INF"
           output-results-sarif: veracode-results.sarif
